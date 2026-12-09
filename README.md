@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `countersign` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # countersign
 
 **A session-bound CSRF token, proven both ways in CI: a forged cross-site request is rejected, a legitimate one passes.**
